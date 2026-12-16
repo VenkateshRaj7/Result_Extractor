@@ -1,0 +1,4 @@
+*.xlsx
+*.csv
+Result_Images/
+__pycache__/
